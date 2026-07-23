@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+React.js+%C2%B7+Node.js+%C2%B7+Java;Building+AI-Powered+Web+Applications;Turning+Ideas+Into+Scalable+Products" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+React.js+%C2%B7+Node.js+%C2%B7+Java;Building+AI-Powered+Web+Applications;Turning+Ideas+Into+Scalable+Products" alt="Typing SVG" />
 
 </div>
 
