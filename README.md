@@ -12,10 +12,6 @@
 
 </div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Full-Stack+Developer+%7C+React.js+%C2%B7+Node.js+%C2%B7+Java;Building+AI-Powered+Web+Applications;Turning+Ideas+Into+Scalable+Products" alt="Typing SVG" />
-
-</div>
-
 <br>
 
 ## 👋 About Me
@@ -120,16 +116,16 @@ Real-time FinTech web app streaming live price, market cap, and trading volume d
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sagar42Swami&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar42Swami&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sagar42Swami&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagar42Swami&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sagar42Swami&amp;theme=tokyonight&amp;hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sagar42Swami&theme=tokyonight&hide_border=true"/>
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sagar42Swami&amp;theme=tokyo-night&amp;hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sagar42Swami&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
@@ -155,7 +151,7 @@ Real-time FinTech web app streaming live price, market cap, and trading volume d
 
 ### 💭 Quote of the Moment
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
 
 <br><br>
 
@@ -163,6 +159,6 @@ Real-time FinTech web app streaming live price, market cap, and trading volume d
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=100&amp;section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 </div>
