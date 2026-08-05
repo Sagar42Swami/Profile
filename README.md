@@ -23,6 +23,7 @@ I'm **Sagar Swami**, a Full-Stack Developer from Pune, India, building responsiv
 - 🔭 Currently building **AI Career Copilot** — an AI-driven career guidance platform
 - 🌱 Currently exploring **Advanced Deep Learning** & **Cloud Deployment**
 - 👯 Open to collaborating on **AI-powered Web Apps** & **Open Source** tools
+- Published 2 research papers in international journals (IJARSCT)
 - 🎓 B.E. in Computer Engineering @ **AISSMS College of Engineering, Pune** (2023–2026)
 - 📫 Reach me at **sagarswami4530@gmail.com**
 
