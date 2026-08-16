@@ -140,7 +140,7 @@ Real-time FinTech web app streaming live price, market cap, and trading volume d
 <br>
 **Puranmal Lahoti Government Polytechnic, Latur** — Diploma in Information Technology *(2020 – 2023)*
 <br>
-*Nirmala Devi Kale High School, Latur** — SSC*(2019 – 2020)*
+**Nirmala Devi Kale High School, Latur** — SSC *(2019 – 2020)*
 <br>
 
 ## 📜 Certifications
