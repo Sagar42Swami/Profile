@@ -139,7 +139,8 @@ Real-time FinTech web app streaming live price, market cap, and trading volume d
 **AISSMS College of Engineering, Pune** — B.E. in Computer Engineering *(2023 – 2026)*
 <br>
 **Puranmal Lahoti Government Polytechnic, Latur** — Diploma in Information Technology *(2020 – 2023)*
-
+<br>
+*Nirmala Devi Kale High School, Latur** — SSC*(2019 – 2020)*
 <br>
 
 ## 📜 Certifications
