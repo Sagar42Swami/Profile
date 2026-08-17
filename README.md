@@ -58,6 +58,20 @@ AI-driven career guidance platform — analyzes resumes, scores ATS compatibilit
 </td>
 <td width="50%">
 
+### 🎬 Film Galaxy
+A premium movie search and exploration portal built with React 18, TypeScript, Tailwind CSS, and Framer Motion, featuring responsive glassmorphic UI and cinematic animations.
+
+[Live Demo 🚀](https://film-galaxy-two.vercel.app/) &bull; [Source Code 📦](https://github.com/Sagar42Swami/film-galaxy)
+
+<br>
+
+`React 18` `TypeScript` `Tailwind CSS` `Framer Motion`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 📈 Mind Metric HUD
 Real-time, interactive browser telemetry dashboard visualizing cognitive focus, stress, and brainwave coherence with dynamic Recharts dial gauges & neon HUD design.
 
@@ -68,8 +82,6 @@ Real-time, interactive browser telemetry dashboard visualizing cognitive focus, 
 `React.js` `Tailwind CSS` `Recharts` `Lucide`
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### 🍵 BrewPredict API
@@ -82,16 +94,21 @@ High-performance, fully documented FastAPI REST API for managing product CRUD op
 `Python` `FastAPI` `Scikit-Learn` `Pydantic`
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 💹 Cryptocurrency Tracker
 Real-time FinTech web app streaming live price, market cap, and volume data via REST APIs, with dynamic filtering and responsive market visualizations.
 
-[Live Demo 🚀](https://crypto-tracker-swami.netlify.app) &bull; [Source Code 📦](https://github.com/Sagar42Swami/Cryptocurrency-Price-Tracker)
+[Live Demo 🚀](https://cryptocurrency-price-tracker-seven.vercel.app/) &bull; [Source Code 📦](https://github.com/Sagar42Swami/Cryptocurrency-Price-Tracker)
 
 <br>
 
 `React.js` `Node.js` `Express.js` `CoinGecko API`
+
+</td>
+<td width="50%">
 
 </td>
 </tr>
