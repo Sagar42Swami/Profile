@@ -200,7 +200,7 @@ Real-time FinTech web app streaming live price, market cap, and volume data via 
 
 - **AISSMS College of Engineering, Pune** — B.E. in Computer Engineering *(2023 – 2026)* — **CGPA 8.55 / 10 (Distinction)**
 - **Puranmal Lahoti Government Polytechnic, Latur** — Diploma in Information Technology *(2020 – 2023)* — **89.38%**
-- **Nirmala Devi Kale High School, Latur** — SSC *(2019 – 2020)*
+- **Nirmala Devi Kale High School, Latur** — SSC *(2019 – 2020)* — **93.40%**
 
 <br>
 
